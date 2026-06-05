@@ -1,0 +1,191 @@
+[
+  {
+    "name": "Ember",
+    "type": "FIRE",
+    "category": "SPECIAL",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 25,
+    "effect": "May burn the target."
+  },
+  {
+    "name": "Aerial Ace",
+    "type": "FLYING",
+    "category": "PHYSICAL",
+    "power": 60,
+    "accuracy": null,
+    "pp": 20,
+    "effect": "Ignores accuracy and evasion."
+  },
+  {
+    "name": "Blaze Kick",
+    "type": "FIRE",
+    "category": "PHYSICAL",
+    "power": 85,
+    "accuracy": 90,
+    "pp": 10,
+    "effect": "High critical hit ratio. May burn."
+  },
+  {
+    "name": "Calm Mind",
+    "type": "PSYCHIC",
+    "category": "STATUS",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "effect": "Raises Special Attack and Special Defense."
+  },
+  {
+    "name": "Leaf Blade",
+    "type": "GRASS",
+    "category": "PHYSICAL",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "effect": "High critical hit ratio."
+  },
+  {
+    "name": "Volt Tackle",
+    "type": "ELECTRIC",
+    "category": "PHYSICAL",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "effect": "Recoil damage. May paralyze."
+  },
+  {
+    "name": "Dragon Claw",
+    "type": "DRAGON",
+    "category": "PHYSICAL",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "effect": "No additional effect."
+  },
+  {
+    "name": "Water Pulse",
+    "type": "WATER",
+    "category": "SPECIAL",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 20,
+    "effect": "May confuse the target."
+  },
+  {
+    "name": "Meteor Mash",
+    "type": "STEEL",
+    "category": "PHYSICAL",
+    "power": 90,
+    "accuracy": 90,
+    "pp": 10,
+    "effect": "May raise user's Attack."
+  },
+  {
+    "name": "Shadow Punch",
+    "type": "GHOST",
+    "category": "PHYSICAL",
+    "power": 60,
+    "accuracy": null,
+    "pp": 20,
+    "effect": "Never misses."
+  },
+  {
+    "name": "Overheat",
+    "type": "FIRE",
+    "category": "SPECIAL",
+    "power": 140,
+    "accuracy": 90,
+    "pp": 5,
+    "effect": "Lowers user's Special Attack sharply."
+  },
+  {
+    "name": "Rock Blast",
+    "type": "ROCK",
+    "category": "PHYSICAL",
+    "power": 25,
+    "accuracy": 90,
+    "pp": 10,
+    "effect": "Hits 2–5 times."
+  },
+  {
+    "name": "Extrasensory",
+    "type": "PSYCHIC",
+    "category": "SPECIAL",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 20,
+    "effect": "May cause flinching."
+  },
+  {
+    "name": "Mud Shot",
+    "type": "GROUND",
+    "category": "SPECIAL",
+    "power": 55,
+    "accuracy": 95,
+    "pp": 15,
+    "effect": "Lowers target's Speed."
+  },
+  {
+    "name": "Signal Beam",
+    "type": "BUG",
+    "category": "SPECIAL",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 15,
+    "effect": "May confuse the target."
+  },
+  {
+    "name": "Air Cutter",
+    "type": "FLYING",
+    "category": "SPECIAL",
+    "power": 55,
+    "accuracy": 95,
+    "pp": 25,
+    "effect": "High critical hit ratio."
+  },
+  {
+    "name": "Iron Defense",
+    "type": "STEEL",
+    "category": "STATUS",
+    "power": null,
+    "accuracy": null,
+    "pp": 15,
+    "effect": "Sharply raises user's Defense."
+  },
+  {
+    "name": "Bulk Up",
+    "type": "FIGHTING",
+    "category": "STATUS",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "effect": "Raises user's Attack and Defense."
+  },
+  {
+    "name": "Poison Fang",
+    "type": "POISON",
+    "category": "PHYSICAL",
+    "power": 50,
+    "accuracy": 100,
+    "pp": 15,
+    "effect": "May badly poison the target."
+  },
+  {
+    "name": "Cosmic Power",
+    "type": "PSYCHIC",
+    "category": "STATUS",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "effect": "Raises user's Defense and Special Defense."
+  },
+  {
+    "name": "Water Spout",
+    "type": "WATER",
+    "category": "SPECIAL",
+    "power": 150,
+    "accuracy": 100,
+    "pp": 5,
+    "effect": "Power decreases as user's HP decreases."
+  }
+]

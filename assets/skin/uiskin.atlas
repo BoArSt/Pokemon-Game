@@ -1,0 +1,33 @@
+uiskin.png
+size: 128,128
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+textbox
+  rotate: false
+  xy: 0, 0
+  size: 128, 32
+  orig: 128, 32
+  offset: 0, 0
+  index: -1
+button
+  rotate: false
+  xy: 0, 32
+  size: 128, 32
+  orig: 128, 32
+  offset: 0, 0
+  index: -1
+button-down
+  rotate: false
+  xy: 0, 64
+  size: 128, 32
+  orig: 128, 32
+  offset: 0, 0
+  index: -1
+button-over
+  rotate: false
+  xy: 0, 96
+  size: 128, 32
+  orig: 128, 32
+  offset: 0, 0
+  index: -1

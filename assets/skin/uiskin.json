@@ -1,0 +1,36 @@
+{
+  "com.badlogic.gdx.graphics.g2d.TextureAtlas": {
+    "uiskin.atlas": {}
+  },
+
+  "com.badlogic.gdx.graphics.Color": {
+    "white":      { "hex": "ffffffff" },
+    "black":      { "hex": "000000ff" },
+    "light-gray": { "hex": "aaaaaaff" },
+    "gray":       { "hex": "888888ff" }
+  },
+
+  "com.badlogic.gdx.scenes.scene2d.ui.Label$LabelStyle": {
+    "default": { "font": "default-font", "fontColor": "white" }
+  },
+
+  "com.badlogic.gdx.scenes.scene2d.ui.TextButton$TextButtonStyle": {
+    "default": {
+      "font":          "default-font",
+      "fontColor":     "black",
+      "downFontColor": "gray",
+      "overFontColor": "light-gray",
+      "up":            "button",
+      "down":          "button-down",
+      "over":          "button-over"
+    }
+  },
+
+  "com.badlogic.gdx.scenes.scene2d.ui.TextField$TextFieldStyle": {
+    "default": {
+      "background": "textbox",
+      "font":       "default-font",
+      "fontColor":  "black"
+    }
+  }
+}
